@@ -1,0 +1,15 @@
+How it Works â€” At a Glance
+Symptom-
+to-Action 
+Flow
+AI Processing
+Model matches 
+symptoms, computes 
+confidence
+Output & Actions
+Ranked predictions, 
+suggested steps
+User Symptoms
+Fever, cough, headache
+ Users enter symptoms â†’  ML analyzes patterns against medical datasets â†’  App returns ranked possibilities, confidence levels, and 
+practical next steps (self-care, monitor, seek care).ÿÿÿÿÿÿ

@@ -1,0 +1,17 @@
+streamlit
+python-dotenv
+
+langchain
+langchain-community
+langchain-google-genai
+
+chromadb
+
+pypdf
+
+google-generativeai
+
+protobuf>=5.26.1
+
+tiktoken
+langchain_huggingface
